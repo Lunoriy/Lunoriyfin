@@ -1,0 +1,142 @@
+/* The glass itself comes from the desktop (the liquid-glass extension) and ~/.config/gtk-4.0/gtk.css. These are only the shapes on top of it. */
+:root { --accent-bg-color: #99cbff; --accent-fg-color: #0e1c2a; }
+window.fin { background-color: rgba(14,18,28,.20); color: #fff; font-size: 15px; border-radius: 15px; }
+window.fin.maximized, window.fin.fullscreen { border-radius: 0; }
+window.fin.fullscreen { background: #000; }
+.fin scrolledwindow, .fin viewport, .fin gridview, .fin listview, .fin list, .fin flowbox { background: none; box-shadow: none; }
+.fin undershoot, .fin overshoot { background: none; box-shadow: none; }
+.fin *:focus-visible { outline: 2px solid rgba(255,255,255,.75); outline-offset: 2px; }
+.fin gridview > child, .fin flowboxchild { background: none; padding: 9px; outline: none; }
+.dim { color: rgba(255,255,255,.68); }
+.small { font-size: 13px; }
+.num { font-feature-settings: "tnum"; }
+.big { font-size: 34px; font-weight: 700; letter-spacing: -.8px; }
+.hero-title { font-size: 38px; font-weight: 750; letter-spacing: -1px; text-shadow: 0 2px 18px rgba(0,8,30,.55); }
+.section { font-size: 20px; font-weight: 700; letter-spacing: -.3px; }
+.name { font-weight: 600; }
+
+/* bars and pills, like the panel and the island */
+.headbar { padding: 12px 14px 6px 16px; }
+.pill { background: rgba(255,255,255,.10); border-radius: 99px; padding: 4px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), inset 0 1px 0 rgba(255,255,255,.18); }
+.pill > button { border-radius: 99px; padding: 4px 16px; min-height: 28px; background: none; border: none; box-shadow: none; color: rgba(255,255,255,.82); font-weight: 600; transition: color 220ms, transform 320ms cubic-bezier(.3,1.5,.5,1); }
+.pill > button:hover { color: #fff; }
+.pill > button:active { transform: scale(.94); }
+.fin entry.find { border-radius: 99px; min-height: 36px; padding: 0 14px; background: rgba(255,255,255,.12); color: #fff; border: none; outline: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); }
+.fin entry.find:focus-within { background: rgba(255,255,255,.18); box-shadow: inset 0 0 0 1px rgba(255,255,255,.38); }
+button.round { min-width: 36px; min-height: 36px; padding: 0; border-radius: 99px; background: none; border: none; box-shadow: none; color: #fff; transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.round:hover { background: rgba(255,255,255,.16); }
+button.round:active { background: rgba(255,255,255,.28); transform: scale(.92); }
+button.round.on { color: var(--accent-bg-color); }
+button.round.main { min-width: 48px; min-height: 48px; background: rgba(255,255,255,.90); color: #12161f; }
+button.round.main:hover { background: #fff; }
+button.chip { border-radius: 99px; padding: 6px 16px; min-height: 24px; font-weight: 600; color: #fff; background: rgba(255,255,255,.12); border: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.22); transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.chip:hover { background: rgba(255,255,255,.22); }
+button.chip.on { background: rgba(255,255,255,.88); color: #12161f; }
+button.go { border-radius: 99px; padding: 9px 24px; min-height: 28px; font-size: 16px; font-weight: 700; background: rgba(255,255,255,.90); color: #12161f; border: none; box-shadow: 0 6px 22px rgba(0,8,30,.35); transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.go:hover { background: #fff; }
+button.go:active { transform: scale(.97); }
+
+/* pictures glide forward like the icons in the dock */
+button.card { background: none; border: none; box-shadow: none; padding: 0; border-radius: 20px; color: #fff; font-weight: 400; }
+button.card .art { transition: transform 420ms cubic-bezier(.3,1.45,.45,1); }
+button.card:hover .art { transform: translateY(-5px) scale(1.045); }
+button.card:active .art { transform: scale(.965); transition-duration: 160ms; }
+.badge { background: rgba(255,255,255,.90); color: #12161f; border-radius: 99px; font-size: 12px; font-weight: 700; padding: 2px 8px; margin: 9px; }
+.badge.done { background: rgba(14,18,28,.72); color: #fff; padding: 4px 5px; }
+
+/* cards and lists */
+.glass { background: rgba(255,255,255,.08); border-radius: 22px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), inset 0 1px 0 rgba(255,255,255,.12); }
+button.line { background: none; border: none; box-shadow: none; border-radius: 18px; padding: 9px; color: #fff; font-weight: 400; transition: background 160ms; }
+button.line:hover { background: rgba(255,255,255,.10); }
+button.line.now { background: rgba(255,255,255,.17); }
+button.line.seen .title { color: rgba(255,255,255,.62); }
+button.tick { min-width: 30px; min-height: 30px; padding: 0; border-radius: 99px; border: none; background: none; color: transparent; box-shadow: inset 0 0 0 1.6px rgba(255,255,255,.34); }
+button.tick:hover { box-shadow: inset 0 0 0 1.6px #fff; color: rgba(255,255,255,.6); }
+button.tick.on { background: rgba(255,255,255,.88); color: #12161f; box-shadow: none; }
+
+/* what is playing: floats above everything, so it is nearly solid like every popover */
+.island { border-radius: 34px; padding: 11px 16px 11px 12px; }
+.note { background: rgba(24,29,43,.92); border-radius: 99px; padding: 7px 16px; font-size: 13px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+
+/* player: the glass behind these is drawn by screen.py */
+.player { background: #000; }
+.player label, .player image { text-shadow: 0 1px 8px rgba(0,8,30,.45); }
+.controls { padding: 10px 20px 12px 20px; }
+.titlebox { padding: 6px 20px 6px 6px; }
+button.skip { background: none; border: none; box-shadow: none; color: #fff; font-weight: 700; font-size: 16px; padding: 11px 24px; border-radius: 99px; }
+button.skip:hover { background: rgba(255,255,255,.16); }
+.osd { font-size: 20px; font-weight: 700; padding: 9px 22px; }
+.fin scale { padding: 9px 0; min-height: 4px; }
+.fin scale > trough { min-height: 4px; border-radius: 9px; background: rgba(255,255,255,.28); border: none; }
+.fin scale > trough > highlight { min-height: 4px; border-radius: 9px; background: #fff; }
+.fin scale > trough > slider { min-width: 14px; min-height: 14px; margin: -5px; background: #fff; border-radius: 99px; border: none; box-shadow: 0 1px 6px rgba(0,8,30,.4); }
+.fin scale.horizontal > trough { min-height: 4px; padding: 0; margin: 0; box-shadow: none; outline: none; }
+.fin scale.horizontal > trough > highlight { min-height: 4px; margin: 0; box-shadow: none; }
+
+/* the glass of bar, island and menus is made by motion.Deck, here is only their tone */
+.caption { backdrop-filter: blur(22px) saturate(1.5); }
+.glassy, .pill { background: rgba(20,26,42,.26); box-shadow: inset 0 0 0 1px rgba(255,255,255,.13), inset 0 1px 0 rgba(255,255,255,.30), 0 4px 18px rgba(0,8,30,.16); }
+.fin entry.find { background: rgba(20,26,42,.26); box-shadow: inset 0 0 0 1px rgba(255,255,255,.13), inset 0 1px 0 rgba(255,255,255,.30), 0 4px 18px rgba(0,8,30,.16); transition: background 220ms; }
+.island { background: rgba(20,26,42,.42); box-shadow: inset 0 0 0 1px rgba(255,255,255,.16), inset 0 1px 0 rgba(255,255,255,.38), 0 14px 40px rgba(0,8,30,.34); }
+.caption { background: rgba(16,21,35,.42); border-radius: 20px; padding: 16px 20px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), inset 0 1px 0 rgba(255,255,255,.34); }
+.menu { background: rgba(20,26,42,.52); color: #fff; border-radius: 22px; padding: 7px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.16), inset 0 1px 0 rgba(255,255,255,.40), 0 18px 50px rgba(0,8,30,.42); }
+.menu button.line { padding: 8px 14px; border-radius: 15px; font-weight: 500; }
+.menu button.line:hover { background: rgba(255,255,255,.18); }
+button.chip:active, button.go:active { transform: scale(.94); }
+button.chip.heart { padding: 6px 12px; }
+.hero-title { font-size: 32px; }
+
+/* scroll indicator: a slim rounded line that floats and grows a little under the pointer */
+.fin scrollbar, .fin scrollbar > range, .fin scrollbar > range > trough { background: none; border: none; box-shadow: none; outline: none; min-width: 0; padding: 0; margin: 0; }
+.fin scrollbar.vertical { padding: 70px 4px 12px 4px; }
+.menu scrollbar.vertical { padding: 6px 1px; }
+.fin scrollbar.vertical > range > trough > slider, .fin scrollbar.vertical.overlay-indicator:not(.dragging):not(.hovering) > range > trough > slider { min-width: 5px; min-height: 48px; margin: 0; border: none; outline: none; border-radius: 99px;
+  background: rgba(255,255,255,.42); box-shadow: 0 0 5px rgba(0,8,30,.28); transition: min-width 240ms cubic-bezier(.3,1.4,.5,1), background 200ms; }
+.fin scrollbar.vertical.hovering > range > trough > slider, .fin scrollbar.vertical.dragging > range > trough > slider { min-width: 9px; background: rgba(255,255,255,.70); }
+
+/* dashboard */
+button.tile { border: none; color: #fff; font-weight: 400; border-radius: 24px; padding: 16px 18px; background: rgba(255,255,255,.085); box-shadow: inset 0 0 0 1px rgba(255,255,255,.11), inset 0 1px 0 rgba(255,255,255,.26);
+  transition: background 220ms, transform 420ms cubic-bezier(.3,1.45,.45,1); }
+button.tile:hover { background: rgba(255,255,255,.14); transform: translateY(-2px) scale(1.012); }
+button.tile:active { transform: scale(.975); }
+.figure { font-size: 22px; font-weight: 700; letter-spacing: -.4px; }
+.frame { border-radius: 99px; padding: 4px 6px; }
+
+/* calm: one bar, no panels on pictures */
+.headbar { padding: 11px 14px 11px 16px; }
+.headbar .pill { background: none; box-shadow: none; padding: 0; }
+.fin .headbar entry.find { background: rgba(255,255,255,.10); box-shadow: none; }
+.fin .headbar entry.find:focus-within { background: rgba(255,255,255,.18); box-shadow: inset 0 0 0 1px rgba(255,255,255,.34); }
+.pill { background: rgba(255,255,255,.07); box-shadow: none; }
+.hero-title { font-size: 34px; }
+.about { color: rgba(255,255,255,.80); line-height: 1.45; }
+.dash { padding: 5px; }
+button.tile, button.tile:hover { background: none; box-shadow: none; border-radius: 18px; padding: 13px 15px; }
+button.tile:hover { background: rgba(255,255,255,.09); transform: none; }
+.figure { font-size: 17px; }
+.shelf .arrows { opacity: 0; transition: opacity 220ms; }
+.shelf:hover .arrows { opacity: 1; }
+.episode button.tick:not(.on) { opacity: 0; transition: opacity 180ms; }
+.episode:hover button.tick:not(.on), .episode button.tick:focus-visible { opacity: 1; }
+.shade { background: linear-gradient(to bottom, rgba(0,0,0,.62), rgba(0,0,0,0)); }
+
+/* accounts, dashboard, sheets */
+.fin entry.field, .fin passwordentry.field, .fin .field { border-radius: 14px; min-height: 40px; padding: 0 14px; background: rgba(255,255,255,.12); color: #fff; border: none; outline: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); }
+.fin .field:focus-within { background: rgba(255,255,255,.18); box-shadow: inset 0 0 0 1px rgba(255,255,255,.40); }
+.fin switch { min-width: 42px; min-height: 25px; border-radius: 99px; background: rgba(255,255,255,.20); border: none; box-shadow: none; outline: none; padding: 0; transition: background 250ms; }
+.fin switch:checked { background: rgba(140,205,255,.78); }
+.fin switch > slider { min-width: 21px; min-height: 21px; margin: 2px; border-radius: 99px; background: #fff; border: none; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.sheet { padding: 16px 17px 13px 17px; }
+.sheet .pill { background: rgba(255,255,255,.10); }
+button.small-go { font-size: 15px; padding: 5px 20px; min-height: 26px; box-shadow: none; }
+button.chip.bad { color: #ffa298; }
+.panel { padding: 18px 20px; }
+.fact { padding: 12px 16px; }
+.rows { padding: 5px; }
+.rows > button.line { padding: 9px 12px; border-radius: 17px; }
+.role { font-size: 12px; font-weight: 700; border-radius: 99px; padding: 3px 11px; background: rgba(255,255,255,.14); }
+.role.strong { background: rgba(255,255,255,.90); color: #12161f; }
+.episode button.quiet { opacity: 0; }
+.episode:hover button.quiet, .episode button.quiet:focus-visible { opacity: 1; }
+.fin toast { margin-bottom: 104px; background: rgba(24,29,43,.94); color: #fff; border-radius: 99px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), 0 8px 26px rgba(0,8,30,.32); }
+.code { border-radius: 18px; background: #fff; }
