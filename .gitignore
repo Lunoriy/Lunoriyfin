@@ -1,5 +1,1 @@
 __pycache__/
-# need a filled private library
-tests/shots.py
-tests/phone.py
-tests/web.mjs

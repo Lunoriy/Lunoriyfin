@@ -42,6 +42,5 @@ Data is in `~/.local/share/lunoriyfin`, the film cache in `~/.cache/lunoriyfin` 
 - `accounts.py` people, passwords (scrypt), sessions, pictures, libraries; `server.py` + `web/` network; `people.py` login, profile, dashboard, playlists in the app.
 - `meta.py` AniList/TVmaze, `intro.py` opening/ending finder, `mpv.py` + `screen.py` video and glass, `player.py`, `music.py`, `reader.py`, `app.py` pages, `parts.py` building blocks, `motion.py` animations.
 - Do not name a CSS class `top`: GTK uses it inside sliders.
-- Tests: `cd tests && python3 test_core.py && python3 test_server.py`
 
 License: MIT
